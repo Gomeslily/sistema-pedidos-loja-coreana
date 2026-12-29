@@ -19,3 +19,9 @@ HTML, CSS e JavaScript, com foco em UX/UI e uso fácil no celular.
 ## Autora
 Elizangela Gomes — desenvolvedora júnior e UX/UI designer em Brasília.
 Instagram: @elizangelalily6
+## Como usar
+1. Cadastre o cliente e o WhatsApp.
+2. Adicione os itens do pedido com quantidade e preço.
+3. Escolha a forma de pagamento e o tipo de entrega.
+4. Acompanhe o status até a entrega.
+5. Envie o resumo do pedido pelo WhatsApp.
